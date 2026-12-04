@@ -1,0 +1,61 @@
+{
+  "data_source": "synthetic-demo-NOT-UNSW-NB15",
+  "synthetic": true,
+  "threshold_sweep": [
+    {
+      "threshold": 0.3,
+      "attack_recall": 1.0,
+      "false_positive_rate": 1.0,
+      "TP": 399,
+      "FP": 501,
+      "TN": 0,
+      "FN": 0
+    },
+    {
+      "threshold": 0.4,
+      "attack_recall": 1.0,
+      "false_positive_rate": 1.0,
+      "TP": 399,
+      "FP": 501,
+      "TN": 0,
+      "FN": 0
+    },
+    {
+      "threshold": 0.5,
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.03992015968063872,
+      "TP": 399,
+      "FP": 20,
+      "TN": 481,
+      "FN": 0
+    },
+    {
+      "threshold": 0.6,
+      "attack_recall": 0.7117794486215538,
+      "false_positive_rate": 0.0,
+      "TP": 284,
+      "FP": 0,
+      "TN": 501,
+      "FN": 115
+    },
+    {
+      "threshold": 0.7,
+      "attack_recall": 0.06516290726817042,
+      "false_positive_rate": 0.0,
+      "TP": 26,
+      "FP": 0,
+      "TN": 501,
+      "FN": 373
+    },
+    {
+      "threshold": 0.8,
+      "attack_recall": 0.0,
+      "false_positive_rate": 0.0,
+      "TP": 0,
+      "FP": 0,
+      "TN": 501,
+      "FN": 399
+    }
+  ],
+  "note": "Synthetic demo: anomaly detector separates Normal vs Attack; attack categories are not distinct in synthetic data, hence multiclass macro-F1 is low. Real UNSW retrain required for meaningful multiclass results."
+}

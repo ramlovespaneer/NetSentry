@@ -1,0 +1,207 @@
+{
+  "objective": "multiclass logistic_regression",
+  "model": "logistic_regression",
+  "task": "multiclass",
+  "seed": 42,
+  "dataset_version": "unsw-nb15-official-or-synthetic-demo-v1",
+  "feature_schema_version": "unsw-nb15-v1",
+  "preprocessing_version": "preproc-v1",
+  "duration_s": 2.221,
+  "validation_metrics": {
+    "accuracy": 0.6011111111111112,
+    "macro_f1": 0.18173022677357042,
+    "weighted_f1": 0.6044128282307074,
+    "per_class": {
+      "Analysis": {
+        "precision": 0.07317073170731707,
+        "recall": 0.08571428571428572,
+        "f1": 0.07894736842105263
+      },
+      "Backdoor": {
+        "precision": 0.04918032786885246,
+        "recall": 0.08571428571428572,
+        "f1": 0.0625
+      },
+      "DoS": {
+        "precision": 0.23076923076923078,
+        "recall": 0.18461538461538463,
+        "f1": 0.20512820512820512
+      },
+      "Exploits": {
+        "precision": 0.25806451612903225,
+        "recall": 0.0963855421686747,
+        "f1": 0.14035087719298245
+      },
+      "Fuzzers": {
+        "precision": 0.09615384615384616,
+        "recall": 0.11363636363636363,
+        "f1": 0.10416666666666667
+      },
+      "Generic": {
+        "precision": 0.12121212121212122,
+        "recall": 0.057971014492753624,
+        "f1": 0.0784313725490196
+      },
+      "Normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Reconnaissance": {
+        "precision": 0.030303030303030304,
+        "recall": 0.02564102564102564,
+        "f1": 0.027777777777777776
+      },
+      "Shellcode": {
+        "precision": 0.024390243902439025,
+        "recall": 0.1111111111111111,
+        "f1": 0.04
+      },
+      "Worms": {
+        "precision": 0.05454545454545454,
+        "recall": 0.15,
+        "f1": 0.08
+      }
+    },
+    "confusion": {
+      "labels": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+      ],
+      "matrix": [
+        [
+          3,
+          8,
+          4,
+          3,
+          7,
+          0,
+          0,
+          3,
+          2,
+          5
+        ],
+        [
+          3,
+          3,
+          5,
+          5,
+          3,
+          4,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          13,
+          12,
+          4,
+          8,
+          7,
+          0,
+          7,
+          4,
+          6
+        ],
+        [
+          12,
+          9,
+          11,
+          8,
+          5,
+          6,
+          0,
+          7,
+          13,
+          12
+        ],
+        [
+          2,
+          4,
+          6,
+          2,
+          5,
+          6,
+          0,
+          5,
+          5,
+          9
+        ],
+        [
+          9,
+          16,
+          6,
+          4,
+          9,
+          4,
+          0,
+          7,
+          7,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          501,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          4,
+          6,
+          5,
+          7,
+          5,
+          0,
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          6,
+          1,
+          0,
+          0,
+          3,
+          3
+        ]
+      ]
+    },
+    "roc_auc_ovr": 0.8051140328261445,
+    "pr_auc_ovr": 0.2010818985282996
+  },
+  "artifact": "multiclass_logistic_regression_netsentry-v1.joblib",
+  "sha256": "0f8f1e07011cbc52fe5d67440710b46df599134e4cd3ce8eff2afca4b277b587"
+}

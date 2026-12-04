@@ -1,0 +1,42 @@
+# NetSentry central configuration (§3.2 maintainability, §4.3)
+app:
+  name: NetSentry
+  version: "1.0.0"
+  environment: local
+  host: "127.0.0.1"   # §13: bind localhost by default
+  port: 8000
+  dashboard_port: 8501
+  max_request_bytes: 1048576   # 1 MiB (§13 oversized requests)
+  max_batch_size: 1000
+
+data:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  training_file: UNSW_NB15_training-set.csv
+  testing_file: UNSW_NB15_testing-set.csv
+  features_file: UNSW-NB15_features.csv
+  synthetic_file: data/interim/synthetic_unsw_nb15.csv
+  random_seed: 42
+
+database:
+  path: netsentry.db
+  foreign_keys: true
+
+models:
+  dir: models
+  preprocessing_version: "preproc-v1"
+  feature_schema_version: "unsw-nb15-v1"
+  dataset_version: "unsw-nb15-official-or-synthetic-demo-v1"
+
+security:
+  api_key_env: NETSENTRY_API_KEY   # never committed (§13, §17)
+  require_api_key_for_state_changing: true
+
+logging:
+  level: INFO
+  dir: logs
+  file: netsentry.log
+
+session:
+  stale_threshold_hours: 4   # §23, Appendix A.3 decision 5 (provisional)

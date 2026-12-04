@@ -1,0 +1,5 @@
+# Data Preprocessing (§7, T-005/T-006)
+Missing: median (numerical) / most-frequent (categorical) — never zero-fill by default. Encoding: one-hot proto/service/state/sflags/dflags with handle_unknown='ignore' (or infrequent grouping). Scaling: StandardScaler only for LR/LOF; trees/IF unscaled. Pipeline: SimpleImputer+OneHotEncoder+StandardScaler via ColumnTransformer, fit on training only, saved with model + feature order + schema version (preproc-v1 / unsw-nb15-v1).
+Splits: official test untouched; training split 80/20 stratified on attack_cat, seed 42, indices persisted to reports/experiments/split_indices.json. Duplicate overlap quantified via row hashes (src/features/splits.py).
+Leakage investigation: id/label/attack_cat excluded; ct_* and rate checked for indirect leakage in notebooks/02; test partition never influences preprocessing/selection/calibration/thresholds.
+Imbalance: class_weight='balanced' first; SMOTE only via imbalanced-learn Pipeline with SMOTENC if tested (documented, not default).
