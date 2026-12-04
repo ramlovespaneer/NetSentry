@@ -1,0 +1,36 @@
+# Decision thresholds — all from validation experiments (§11.3)
+# Provisional bands (§11.1, Appendix A.3 decision 4) — validate against
+# validation-set outcomes and alert volume before production use.
+threat_score:
+  bands:
+    low: [0, 29]
+    moderate: [30, 59]
+    high: [60, 79]
+    critical: [80, 100]
+
+uncertainty:
+  # Top-probability below this (set on validation, §8.5) => inconclusive
+  min_top_probability: 0.60
+  # Anomaly vs supervised disagreement rule (§11.3) — provisional
+  disagreement_anomaly_score: 0.75
+
+alert:
+  # Validated-rule triggers (§15.2) — thresholds, not hard-coded in code
+  min_threat_score_for_alert: 60
+  critical_severity_triggers_alert: true
+  strong_anomaly_score: 0.75
+  supported_attack_categories:
+    - Analysis
+    - Backdoor
+    - DoS
+    - Exploits
+    - Fuzzers
+    - Generic
+    - Reconnaissance
+    - Shellcode
+    - Worms
+
+anomaly:
+  contamination: 0.05
+  # Threshold tuned on validation only (§9); stored after T-011 run
+  score_threshold: 0.0

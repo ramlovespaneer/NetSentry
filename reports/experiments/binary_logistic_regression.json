@@ -1,0 +1,26 @@
+{
+  "objective": "binary logistic_regression",
+  "model": "logistic_regression",
+  "task": "binary",
+  "seed": 42,
+  "dataset_version": "unsw-nb15-official-or-synthetic-demo-v1",
+  "feature_schema_version": "unsw-nb15-v1",
+  "preprocessing_version": "preproc-v1",
+  "duration_s": 0.011,
+  "validation_metrics": {
+    "TP": 399,
+    "TN": 501,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "brier_score": 3.7723667450137997e-05
+  },
+  "artifact": "binary_logistic_regression_netsentry-v1.joblib",
+  "sha256": "5234db9104e0a8846618d4f02a9271f0919be3a552f2a02ebd2b626dacce8da3"
+}

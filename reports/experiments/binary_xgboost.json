@@ -1,0 +1,26 @@
+{
+  "objective": "binary xgboost",
+  "model": "xgboost",
+  "task": "binary",
+  "seed": 42,
+  "dataset_version": "unsw-nb15-official-or-synthetic-demo-v1",
+  "feature_schema_version": "unsw-nb15-v1",
+  "preprocessing_version": "preproc-v1",
+  "duration_s": 0.214,
+  "validation_metrics": {
+    "TP": 399,
+    "TN": 500,
+    "FP": 1,
+    "FN": 0,
+    "accuracy": 0.9988888888888889,
+    "precision": 0.9975,
+    "recall": 1.0,
+    "f1": 0.9987484355444305,
+    "false_positive_rate": 0.001996007984031936,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "brier_score": 0.0009119100286625326
+  },
+  "artifact": "binary_xgboost_netsentry-v1.joblib",
+  "sha256": "5fe92a47a55f0d3f92ff28e41a2922c9ab77d0a0e7fd76f0af7e39d735bda363"
+}

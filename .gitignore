@@ -1,0 +1,45 @@
+# NetSentry .gitignore — §4.2 repository rules
+# Raw datasets / captures are never committed
+data/raw/*
+!data/raw/.gitkeep
+data/external/*
+!data/external/.gitkeep
+*.pcap
+*.pcapng
+*.cap
+# Generated data
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+# Models: artifacts are generated; metadata is committed
+models/*.joblib
+models/*.pkl
+models/*.pickle
+!models/.gitkeep
+# DB / logs
+*.db
+*.sqlite
+*.sqlite3
+netsentry.db
+logs/*
+!logs/.gitkeep
+# Reports generated figures (keep experiment JSON/MD)
+reports/figures/*
+!reports/figures/.gitkeep
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Jupyter
+.ipynb_checkpoints/
+# Streamlit
+.streamlit/secrets.toml

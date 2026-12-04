@@ -1,0 +1,5 @@
+# Networking Fundamentals (§5, T-001)
+Packet vs flow: a packet is one unit of communication; a flow summarises communication between two endpoints over an interval (addresses, ports, protocol, duration, packet/byte counts per direction, connection state). NetSentry detects on flow-level features.
+OSI/TCP-IP, IPv4/subnets, ports, TCP setup/teardown (SYN/SYN-ACK/ACK, FIN/RST), UDP, DNS, HTTP/HTTPS, ICMP, headers, connection state, counters — see UNSW feature definitions in DATASET_DICTIONARY.md.
+Wireshark (authorised traffic only): find active interface, inspect TCP/UDP/DNS, connection establishment, addresses/ports/protocol fields/timing. Record interface, filters used, and 3 example flows (redacted IPs in public docs).
+How packets become flows: capture -> 5-tuple grouping (src/dst IP/port + protocol) -> per-direction counters -> duration/state -> flow record -> feature adapter -> detection pipeline. Flow statistics help because attacks alter rates, byte/packet ratios, durations and connection counts vs normal behaviour.

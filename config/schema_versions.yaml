@@ -1,0 +1,15 @@
+# Version registry (§3.1 FR-018/FR-019, §14 schema-version table)
+feature_schema:
+  current: unsw-nb15-v1
+  versions:
+    unsw-nb15-v1:
+      description: UNSW-NB15 flow features (47 model features + id/label/attack_cat)
+      categorical: [proto, service, state, sflags, dflags]
+      # numerical list is canonical in src/features/schema.py
+preprocessing:
+  current: preproc-v1
+dataset:
+  current: unsw-nb15-official-or-synthetic-demo-v1
+model:
+  current: netsentry-v1
+database_schema: 1

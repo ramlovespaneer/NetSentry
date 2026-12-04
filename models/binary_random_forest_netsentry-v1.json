@@ -1,0 +1,24 @@
+{
+  "artifact": "binary_random_forest_netsentry-v1.joblib",
+  "sha256": "5819f6fe9879a32b4fa18b9f751bb42f54fa24d21981350ebd020258ed4ea89c",
+  "model_name": "random_forest",
+  "task": "binary",
+  "version": "netsentry-v1",
+  "feature_schema_version": "unsw-nb15-v1",
+  "preprocessing_version": "preproc-v1",
+  "validation_metrics": {
+    "TP": 399,
+    "TN": 501,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "brier_score": 0.007529638888888889
+  },
+  "duration_s": 1.057
+}

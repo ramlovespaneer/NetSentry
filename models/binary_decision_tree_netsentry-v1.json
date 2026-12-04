@@ -1,0 +1,24 @@
+{
+  "artifact": "binary_decision_tree_netsentry-v1.joblib",
+  "sha256": "1a16af85e65b6513f6c0d64224f6db265ebaa80a4b267520e7f70d0132332386",
+  "model_name": "decision_tree",
+  "task": "binary",
+  "version": "netsentry-v1",
+  "feature_schema_version": "unsw-nb15-v1",
+  "preprocessing_version": "preproc-v1",
+  "validation_metrics": {
+    "TP": 383,
+    "TN": 485,
+    "FP": 16,
+    "FN": 16,
+    "accuracy": 0.9644444444444444,
+    "precision": 0.9598997493734336,
+    "recall": 0.9598997493734336,
+    "f1": 0.9598997493734336,
+    "false_positive_rate": 0.031936127744510975,
+    "roc_auc": 0.9639818108144613,
+    "pr_auc": 0.9391853066249584,
+    "brier_score": 0.035555555555555556
+  },
+  "duration_s": 0.087
+}
